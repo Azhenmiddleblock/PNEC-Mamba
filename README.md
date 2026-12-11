@@ -1,5 +1,10 @@
 # PNEC-Mamba
 
+weights: https://pan.baidu.com/s/1kl6XIidilM8WCNE2zfmbVg?pwd=zge2 提取码: zge2 
+
+data: https://pan.baidu.com/s/1quNA7KEM6GR4QeuJAW_Ibg?pwd=2tsa 提取码: 2tsa 
+
+
 Code for **PNEC-Mamba: Prototype-Guided Positive-Negative Evidence Calibration for Hyperspectral Image Classification**.
 
 This repository supports training and evaluation on University of Pavia (UP), Houston 2013, and WHU-Hi-HanChuan. It contains one entry point and three implementation modules. Datasets, trained weights, binary dependency packages, and experiment outputs are not included.
